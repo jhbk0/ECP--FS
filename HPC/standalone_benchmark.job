@@ -1,0 +1,88 @@
+#!/bin/bash
+#SBATCH --job-name=ecp_all
+#SBATCH --output=ecp_all_%a.out
+#SBATCH --error=ecp_all_%a.err
+#SBATCH --array=0-3%1
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem=120G
+#SBATCH --time=24:00:00
+#SBATCH --partition=cores
+
+# Full stand-alone benchmark. One array task per dataset (0 ccnews, 1 imagenet, 2 laion, 3 msmarco), one task at a time.
+# The tree has 2 levels below 5 million vectors and 3 above.
+# The cluster size C is set in bytes (128 KB to 8 MB; msmarco starts at 512 KB because smaller clusters would create millions of files)
+# and the target number of vectors per cluster is C divided by the size of one vector.
+# For every cluster size:
+#   1. unlimited cache, 500 queries, a cold and a warm pass, with search_exp chosen so that a query opens 3, 12, 50, 200 and 800 MB
+#   2. cluster cache limited to 25% of the index size, 300 queries, 12 and 50 MB per query
+# The 512 KB size also gets the full cache sweep (100%, 50%, 25% and 10% of the index size).
+# Results: ~/ecp_results/all_<dataset>_C<KB>kb*.jsonl, plus meta, leaf-size and per-query files.
+
+set -eo pipefail
+export TMPDIR=$HOME/tmp TMP_DIR=$HOME/tmp TMP=$HOME/tmp TEMP=$HOME/tmp
+mkdir -p "$TMPDIR" "$HOME/ecp_results"
+
+NAMES=(ccnews-nomic-768-normalized imagenet-clip-512-normalized laion-clip-512-normalized msmarco-qwen-1024-normalized)
+NAME=${NAMES[$SLURM_ARRAY_TASK_ID]}
+SHORT=${NAME%%-*}
+DATA=$HOME/vibe_data/$NAME.hdf5
+RES=$HOME/ecp_results
+SCRIPTS=$SLURM_SUBMIT_DIR
+SCR=/scratch/${SLURM_JOB_ID}
+if [ "$SHORT" = "msmarco" ]; then SIZES="512 1024 2048 4096 8192"; NEED=80; else SIZES="128 256 512 1024 2048 4096 8192"; NEED=20; fi
+
+echo "=== CONTEXT: $NAME ==="; hostname; date; nproc; lscpu | grep "Model name"; free -g | head -2
+echo "load average: $(cat /proc/loadavg)"
+test -f "$DATA" || { echo "STOP: $DATA not found"; exit 1; }
+test -f "$SCRIPTS/standalone_benchmark.py" || { echo "STOP: standalone_benchmark.py missing, submit this job from the benchmark folder"; exit 1; }
+avail_gb=$(df -BG --output=avail /scratch | tail -1 | tr -dc '0-9')
+[ "${avail_gb:-0}" -ge "$NEED" ] || { echo "STOP: less than $NEED GB free in /scratch"; exit 1; }
+
+module load Miniconda3/25.5.1-1
+source /opt/itu/easybuild/software/Miniconda3/25.5.1-1/etc/profile.d/conda.sh
+conda activate "$HOME/ecp_env"
+python -c "import ecpfs; print('env OK')"
+export ECP_SHA=$(git -C "$HOME/ecp_src" rev-parse HEAD 2>/dev/null || echo unknown)
+cleanup() { rm -rf "$SCR"; echo "scratch cleaned"; }
+trap cleanup EXIT INT TERM
+mkdir -p "$SCR"
+CPU=$(python -c "import os; print(min(os.sched_getaffinity(0)))")
+D=$(python -c "import h5py; print(h5py.File('$DATA','r')['train'].shape[1])")
+N=$(python -c "import h5py; print(h5py.File('$DATA','r')['train'].shape[0])")
+V=$((D*4))
+if [ "$N" -lt 5000000 ]; then LEVELS=2; else LEVELS=3; fi
+echo "vectors $N, dimensions $D, vector size V = $V bytes (float32); tree levels $LEVELS (2 if under 5M vectors, else 3); cluster sizes (KB): $SIZES"
+
+# Converts megabytes per query into search_exp, the number of leaf clusters a query opens.
+se_list() { python -c "
+import sys
+C=int(sys.argv[1])*1024
+out=[]
+for mb in sys.argv[2:]:
+    se=max(1,round(float(mb)*1048576/C))
+    if se not in out: out.append(se)
+print(','.join(map(str,out)))" "$@"; }
+
+for CKB in $SIZES; do
+  ITEMS=$(python -c "print(max(2, round($CKB*1024/$V)))")
+  echo; echo "=================== C = $CKB KB -> target_items $ITEMS ==================="; date
+  COMMON="--data $DATA --workdir $SCR --target $ITEMS --levels $LEVELS --k 100"
+  OUT=$RES/all_${SHORT}_C${CKB}kb
+  python "$SCRIPTS/standalone_benchmark.py" $COMMON --out ${OUT}.jsonl --build-only || { echo "FAILED build for C=$CKB KB (continuing)"; rm -rf "$SCR"/*; continue; }
+
+  SE1=$(se_list $CKB 3 12 50 200 800)
+  echo "--- unlimited cache, search_exp $SE1"; date
+  RAYON_NUM_THREADS=1 taskset -c "$CPU" python "$SCRIPTS/standalone_benchmark.py" $COMMON --out ${OUT}.jsonl --search-exp $SE1 --n-queries 500 --passes 2 --cold 1 || echo "FAILED unlimited run for C=$CKB KB (continuing)"
+
+  # Only the 512 KB size gets the full cache sweep.
+  if [ "$CKB" = "512" ]; then FRACS="1.0 0.5 0.25 0.1"; SE2=$(se_list $CKB 12 50 200); else FRACS="0.25"; SE2=$(se_list $CKB 12 50); fi
+  for FR in $FRACS; do
+    echo "--- cache limit $FR x index size, search_exp $SE2"; date
+    RAYON_NUM_THREADS=1 taskset -c "$CPU" python "$SCRIPTS/standalone_benchmark.py" $COMMON --out ${OUT}_m${FR}.jsonl --search-exp $SE2 --n-queries 300 --passes 2 --cold 1 --index-memory-frac $FR || echo "FAILED cache $FR for C=$CKB KB (continuing)"
+  done
+  # Free the scratch disk before the next cluster size.
+  rm -rf "$SCR"/*
+done
+echo; echo "=== SUMMARY ==="; date; ls -l $RES/all_${SHORT}_* | head -120
+echo "ALL DONE"

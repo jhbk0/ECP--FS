@@ -1,0 +1,379 @@
+algo,dataset,name,cluster_kb,search_exp,recall100,qps,build_s,index_bytes_on_disk,queries,run_count,group,file
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=12)",1024,12,0.54064,419.68742690848404,15.861428022384644,1424620481,1000,5,12,normalized_768_1024.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=200)",1024,200,0.95572,34.64547448979104,15.861428022384644,1424620481,1000,5,200,normalized_768_1024.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=3)",1024,3,0.33825,1421.8114895020246,15.861428022384644,1424620481,1000,5,3,normalized_768_1024.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=50)",1024,50,0.79197,123.00185903464086,15.861428022384644,1424620481,1000,5,50,normalized_768_1024.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=800)",1024,800,0.99953,10.615354239495973,15.861428022384644,1424620481,1000,5,800,normalized_768_1024.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=1600)",128,1600,0.98161,30.777851165320392,24.900885581970215,1505637479,1000,5,1600,normalized_768_128.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=24)",128,24,0.46032,1373.5663232371217,24.900885581970215,1505637479,1000,5,24,normalized_768_128.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=400)",128,400,0.88043,113.86336938879187,24.900885581970215,1505637479,1000,5,400,normalized_768_128.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=6400)",128,6400,0.99981,8.431924356312498,24.900885581970215,1505637479,1000,5,6400,normalized_768_128.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=96)",128,96,0.67525,410.429283088143,24.900885581970215,1505637479,1000,5,96,normalized_768_128.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=100)",2048,100,0.92829,36.629712968904734,15.02184796333313,1418744789,1000,5,100,normalized_768_2048.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=2)",2048,2,0.33631,1147.1506068347385,15.02184796333313,1418744789,1000,5,2,normalized_768_2048.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=25)",2048,25,0.73718,128.2393549826748,15.02184796333313,1418744789,1000,5,25,normalized_768_2048.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=400)",2048,400,0.99855,10.631629612069679,15.02184796333313,1418744789,1000,5,400,normalized_768_2048.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=6)",2048,6,0.49992,427.3459999163991,15.02184796333313,1418744789,1000,5,6,normalized_768_2048.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=12)",256,12,0.43009,1575.2871130985066,19.776572704315186,1459721440,1000,5,12,normalized_768_256.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=200)",256,200,0.85499,129.8592796953222,19.776572704315186,1459721440,1000,5,200,normalized_768_256.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=3200)",256,3200,0.99978,9.778158307347386,19.776572704315186,1459721440,1000,5,3200,normalized_768_256.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=48)",256,48,0.63508,462.6542616906708,19.776572704315186,1459721440,1000,5,48,normalized_768_256.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=800)",256,800,0.97601,35.48945823368276,19.776572704315186,1459721440,1000,5,800,normalized_768_256.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=1)",4096,1,0.27578,1259.519536095581,14.515651226043701,1415814672,1000,5,1,normalized_768_4096.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=12)",4096,12,0.68951,134.58429458706837,14.515651226043701,1415814672,1000,5,12,normalized_768_4096.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=200)",4096,200,0.99746,10.600905494938416,14.515651226043701,1415814672,1000,5,200,normalized_768_4096.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=3)",4096,3,0.4502,454.9438169194825,14.515651226043701,1415814672,1000,5,3,normalized_768_4096.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=50)",4096,50,0.91119,36.75267243623697,14.515651226043701,1415814672,1000,5,50,normalized_768_4096.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=100)",512,100,0.797,130.91816513105059,17.208738327026367,1436205457,1000,5,100,normalized_768_512.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=1600)",512,1600,0.9992,10.400683538308998,17.208738327026367,1436205457,1000,5,1600,normalized_768_512.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=24)",512,24,0.57268,453.8149123085954,17.208738327026367,1436205457,1000,5,24,normalized_768_512.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=400)",512,400,0.95905,36.67802133383212,17.208738327026367,1436205457,1000,5,400,normalized_768_512.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=6)",512,6,0.3748,1528.6627922432756,17.208738327026367,1436205457,1000,5,6,normalized_768_512.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=1)",8192,1,0.28468,609.6105256893467,14.45806097984314,1414360120,1000,5,1,normalized_768_8192.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=100)",8192,100,0.99521,10.794863408640898,14.45806097984314,1414360120,1000,5,100,normalized_768_8192.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=2)",8192,2,0.39623,322.32877969652407,14.45806097984314,1414360120,1000,5,2,normalized_768_8192.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=25)",8192,25,0.86879,36.17159426098426,14.45806097984314,1414360120,1000,5,25,normalized_768_8192.hdf5
+ecpfs,ccnews-nomic-768-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=6)",8192,6,0.60207,123.31712067500939,14.45806097984314,1414360120,1000,5,6,normalized_768_8192.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=12)",1024,12,0.56677,482.10011717881105,29.646894931793213,2454715207,1000,5,12,normalized_512_1024.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=200)",1024,200,0.90828,36.08993967333316,29.646894931793213,2454715207,1000,5,200,normalized_512_1024.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=3)",1024,3,0.39553,1626.6954526259908,29.646894931793213,2454715207,1000,5,3,normalized_512_1024.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=50)",1024,50,0.75595,130.70708674735823,29.646894931793213,2454715207,1000,5,50,normalized_512_1024.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=800)",1024,800,0.99689,9.629545664108527,29.646894931793213,2454715207,1000,5,800,normalized_512_1024.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=1600)",128,1600,0.97346,28.735893212686076,63.239749908447266,2560923485,1000,5,1600,normalized_512_128.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=24)",128,24,0.54541,1146.842710287479,63.239749908447266,2560923485,1000,5,24,normalized_512_128.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=400)",128,400,0.8587,107.1571838199155,63.239749908447266,2560923485,1000,5,400,normalized_512_128.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=6400)",128,6400,0.99973,7.625789148673169,63.239749908447266,2560923485,1000,5,6400,normalized_512_128.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=96)",128,96,0.68514,382.8222364602636,63.239749908447266,2560923485,1000,5,96,normalized_512_128.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=100)",2048,100,0.88409,37.075440662044805,27.605804920196533,2447907276,1000,5,100,normalized_512_2048.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=2)",2048,2,0.34937,1341.914300022446,27.605804920196533,2447907276,1000,5,2,normalized_512_2048.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=25)",2048,25,0.66544,138.9130062966253,27.605804920196533,2447907276,1000,5,25,normalized_512_2048.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=400)",2048,400,0.99408,9.921894148818213,27.605804920196533,2447907276,1000,5,400,normalized_512_2048.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=6)",2048,6,0.49227,494.4252079993503,27.605804920196533,2447907276,1000,5,6,normalized_512_2048.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=12)",256,12,0.46905,1470.082452449227,40.36004614830017,2499327614,1000,5,12,normalized_512_256.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=200)",256,200,0.78372,122.17660092408312,40.36004614830017,2499327614,1000,5,200,normalized_512_256.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=3200)",256,3200,0.99951,8.546762474979486,40.36004614830017,2499327614,1000,5,3200,normalized_512_256.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=48)",256,48,0.61096,436.3592627073083,40.36004614830017,2499327614,1000,5,48,normalized_512_256.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=800)",256,800,0.95406,32.58924320433477,40.36004614830017,2499327614,1000,5,800,normalized_512_256.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=1)",4096,1,0.31112,1176.1907609874256,26.28759241104126,2444435677,1000,5,1,normalized_512_4096.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=12)",4096,12,0.67115,125.42040162662423,26.28759241104126,2444435677,1000,5,12,normalized_512_4096.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=200)",4096,200,0.99051,9.685418932432944,26.28759241104126,2444435677,1000,5,200,normalized_512_4096.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=3)",4096,3,0.48411,435.3865713916355,26.28759241104126,2444435677,1000,5,3,normalized_512_4096.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=50)",4096,50,0.86442,34.844900968639365,26.28759241104126,2444435677,1000,5,50,normalized_512_4096.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=100)",512,100,0.73789,127.11270085556056,33.71128273010254,2469293852,1000,5,100,normalized_512_512.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=1600)",512,1600,0.99858,9.056550213647414,33.71128273010254,2469293852,1000,5,1600,normalized_512_512.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=24)",512,24,0.57927,454.66418584584807,33.71128273010254,2469293852,1000,5,24,normalized_512_512.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=400)",512,400,0.93203,34.24757481519464,33.71128273010254,2469293852,1000,5,400,normalized_512_512.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=6)",512,6,0.42505,1546.6538465767796,33.71128273010254,2469293852,1000,5,6,normalized_512_512.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=1)",8192,1,0.38219,584.1122921056715,24.759023189544678,2442882496,1000,5,1,normalized_512_8192.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=100)",8192,100,0.99311,9.682881423087181,24.759023189544678,2442882496,1000,5,100,normalized_512_8192.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=2)",8192,2,0.50629,305.16577880521305,24.759023189544678,2442882496,1000,5,2,normalized_512_8192.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=25)",8192,25,0.89767,32.316631568357,24.759023189544678,2442882496,1000,5,25,normalized_512_8192.hdf5
+ecpfs,imagenet-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=6)",8192,6,0.6888,114.832545529765,24.759023189544678,2442882496,1000,5,6,normalized_512_8192.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=12)",1024,12,0.2904,484.04684430369474,22.7256178855896,1906488254,1000,5,12,normalized_512_1024.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=200)",1024,200,0.76004,37.18631901359162,22.7256178855896,1906488254,1000,5,200,normalized_512_1024.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=3)",1024,3,0.14484,1788.4323709846626,22.7256178855896,1906488254,1000,5,3,normalized_512_1024.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=50)",1024,50,0.50121,133.0714041500529,22.7256178855896,1906488254,1000,5,50,normalized_512_1024.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=1024, levels=2, search_exp=800)",1024,800,0.96123,10.338462054242719,22.7256178855896,1906488254,1000,5,800,normalized_512_1024.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=1600)",128,1600,0.89522,28.316145323561717,35.87524127960205,1989519081,1000,5,1600,normalized_512_128.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=24)",128,24,0.30628,1427.2208497123154,35.87524127960205,1989519081,1000,5,24,normalized_512_128.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=400)",128,400,0.71248,106.53587801808065,35.87524127960205,1989519081,1000,5,400,normalized_512_128.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=6400)",128,6400,0.99029,7.896443215680292,35.87524127960205,1989519081,1000,5,6400,normalized_512_128.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=128, levels=2, search_exp=96)",128,96,0.50268,398.0103953255945,35.87524127960205,1989519081,1000,5,96,normalized_512_128.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=100)",2048,100,0.73353,35.956923830192025,21.137567043304443,1901468461,1000,5,100,normalized_512_2048.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=2)",2048,2,0.15381,1248.408729202599,21.137567043304443,1901468461,1000,5,2,normalized_512_2048.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=25)",2048,25,0.47884,125.10489901371128,21.137567043304443,1901468461,1000,5,25,normalized_512_2048.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=400)",2048,400,0.95147,10.373469851516335,21.137567043304443,1901468461,1000,5,400,normalized_512_2048.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=2048, levels=2, search_exp=6)",2048,6,0.27165,440.47308001762997,21.137567043304443,1901468461,1000,5,6,normalized_512_2048.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=12)",256,12,0.25816,1567.1140854868609,28.653809070587158,1940803020,1000,5,12,normalized_512_256.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=200)",256,200,0.64934,118.6239323611645,28.653809070587158,1940803020,1000,5,200,normalized_512_256.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=3200)",256,3200,0.9875,8.454604585999473,28.653809070587158,1940803020,1000,5,3200,normalized_512_256.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=48)",256,48,0.4351,448.8110023021013,28.653809070587158,1940803020,1000,5,48,normalized_512_256.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=256, levels=2, search_exp=800)",256,800,0.86477,31.730564841440906,28.653809070587158,1940803020,1000,5,800,normalized_512_256.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=1)",4096,1,0.10429,1036.5821523097304,20.424582958221436,1899251648,1000,5,1,normalized_512_4096.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=12)",4096,12,0.40198,123.86774674613127,20.424582958221436,1899251648,1000,5,12,normalized_512_4096.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=200)",4096,200,0.93404,10.53711182874165,20.424582958221436,1899251648,1000,5,200,normalized_512_4096.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=3)",4096,3,0.20605,405.668044558062,20.424582958221436,1899251648,1000,5,3,normalized_512_4096.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=4096, levels=2, search_exp=50)",4096,50,0.66835,36.490441444675405,20.424582958221436,1899251648,1000,5,50,normalized_512_4096.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=100)",512,100,0.59692,119.71484510625741,25.034041166305542,1917572989,1000,5,100,normalized_512_512.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=1600)",512,1600,0.9836,9.16998002189301,25.034041166305542,1917572989,1000,5,1600,normalized_512_512.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=24)",512,24,0.3779,441.54368874002176,25.034041166305542,1917572989,1000,5,24,normalized_512_512.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=400)",512,400,0.83317,33.21365497910382,25.034041166305542,1917572989,1000,5,400,normalized_512_512.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=512, levels=2, search_exp=6)",512,6,0.20302,1561.51900402731,25.034041166305542,1917572989,1000,5,6,normalized_512_512.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=1)",8192,1,0.11721,638.1326710538495,20.4010648727417,1898158752,1000,5,1,normalized_512_8192.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=100)",8192,100,0.93034,10.014595191340746,20.4010648727417,1898158752,1000,5,100,normalized_512_8192.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=2)",8192,2,0.19202,327.9127982727068,20.4010648727417,1898158752,1000,5,2,normalized_512_8192.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=25)",8192,25,0.63728,34.353237154731765,20.4010648727417,1898158752,1000,5,25,normalized_512_8192.hdf5
+ecpfs,laion-clip-512-normalized,"EcpFs(cluster_kb=8192, levels=2, search_exp=6)",8192,6,0.35636,121.61696124622105,20.4010648727417,1898158752,1000,5,6,normalized_512_8192.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=1024, levels=3, search_exp=12)",1024,12,0.24042,531.3315110805773,594.8064570426941,32584970105,1000,5,12,normalized_1024_1024.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=1024, levels=3, search_exp=200)",1024,200,0.55029,40.950874174298185,594.8064570426941,32584970105,1000,5,200,normalized_1024_1024.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=1024, levels=3, search_exp=3)",1024,3,0.15622,1752.3448666285592,594.8064570426941,32584970105,1000,5,3,normalized_1024_1024.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=1024, levels=3, search_exp=50)",1024,50,0.36758,148.91826351853612,594.8064570426941,32584970105,1000,5,50,normalized_1024_1024.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=1024, levels=3, search_exp=800)",1024,800,0.7514,11.178077671279953,594.8064570426941,32584970105,1000,5,800,normalized_1024_1024.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=2048, levels=3, search_exp=100)",2048,100,0.50454,41.88659850226498,565.2597057819366,32415705579,1000,5,100,normalized_1024_2048.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=2048, levels=3, search_exp=2)",2048,2,0.14637,1489.6780417956104,565.2597057819366,32415705579,1000,5,2,normalized_1024_2048.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=2048, levels=3, search_exp=25)",2048,25,0.33651,152.57848678650723,565.2597057819366,32415705579,1000,5,25,normalized_1024_2048.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=2048, levels=3, search_exp=400)",2048,400,0.70953,11.46312927789272,565.2597057819366,32415705579,1000,5,400,normalized_1024_2048.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=2048, levels=3, search_exp=6)",2048,6,0.21554,535.9100263944947,565.2597057819366,32415705579,1000,5,6,normalized_1024_2048.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=4096, levels=3, search_exp=1)",4096,1,0.11377,1425.8959252849547,555.8909933567047,32332412722,1000,5,1,normalized_1024_4096.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=4096, levels=3, search_exp=12)",4096,12,0.29063,146.77782744031518,555.8909933567047,32332412722,1000,5,12,normalized_1024_4096.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=4096, levels=3, search_exp=200)",4096,200,0.66467,11.375554183443237,555.8909933567047,32332412722,1000,5,200,normalized_1024_4096.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=4096, levels=3, search_exp=3)",4096,3,0.18737,505.359407089596,555.8909933567047,32332412722,1000,5,3,normalized_1024_4096.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=4096, levels=3, search_exp=50)",4096,50,0.45479,40.53129920642885,555.8909933567047,32332412722,1000,5,50,normalized_1024_4096.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=512, levels=3, search_exp=100)",512,100,0.39442,150.34460288512923,627.7478544712067,32928245738,1000,5,100,normalized_1024_512.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=512, levels=3, search_exp=1600)",512,1600,0.77632,10.911534553151528,627.7478544712067,32928245738,1000,5,1600,normalized_1024_512.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=512, levels=3, search_exp=24)",512,24,0.26112,541.2742980361439,627.7478544712067,32928245738,1000,5,24,normalized_1024_512.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=512, levels=3, search_exp=400)",512,400,0.58049,40.690260392027994,627.7478544712067,32928245738,1000,5,400,normalized_1024_512.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=512, levels=3, search_exp=6)",512,6,0.16513,1797.337355373376,627.7478544712067,32928245738,1000,5,6,normalized_1024_512.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=8192, levels=3, search_exp=1)",8192,1,0.11484,704.9697385422335,550.9660077095032,32289354875,1000,5,1,normalized_1024_8192.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=8192, levels=3, search_exp=100)",8192,100,0.63428,10.727829617919301,550.9660077095032,32289354875,1000,5,100,normalized_1024_8192.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=8192, levels=3, search_exp=2)",8192,2,0.16051,359.208408942498,550.9660077095032,32289354875,1000,5,2,normalized_1024_8192.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=8192, levels=3, search_exp=25)",8192,25,0.408,37.599261254286624,550.9660077095032,32289354875,1000,5,25,normalized_1024_8192.hdf5
+ecpfs-msmarco,msmarco-qwen-1024-normalized,"EcpFs(cluster_kb=8192, levels=3, search_exp=6)",8192,6,0.24906,136.06208042020364,550.9660077095032,32289354875,1000,5,6,normalized_1024_8192.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=10)",,,0.96982,1307.8995430541192,1871.855975151062,,1000,5,10,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=100)",,,0.96982,1284.5878175719374,1871.855975151062,,1000,5,100,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=1000)",,,0.99997,174.03536401439115,1871.855975151062,,1000,5,1000,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=150)",,,0.98669,892.6016501148381,1871.855975151062,,1000,5,150,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=20)",,,0.96982,1349.4879827026134,1871.855975151062,,1000,5,20,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=200)",,,0.99281,719.7529300335951,1871.855975151062,,1000,5,200,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=30)",,,0.96982,1313.631192413908,1871.855975151062,,1000,5,30,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=300)",,,0.99725,503.36558535777436,1871.855975151062,,1000,5,300,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=40)",,,0.96982,1306.817272847861,1871.855975151062,,1000,5,40,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=400)",,,0.99877,393.7202351790146,1871.855975151062,,1000,5,400,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=50)",,,0.96982,1334.3808032103784,1871.855975151062,,1000,5,50,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=500)",,,0.99949,314.62695971278333,1871.855975151062,,1000,5,500,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=60)",,,0.96982,1269.832115811198,1871.855975151062,,1000,5,60,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=600)",,,0.9997,270.30315742808716,1871.855975151062,,1000,5,600,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=80)",,,0.96982,1284.2347403452895,1871.855975151062,,1000,5,80,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=800)",,,0.99994,211.9668463916397,1871.855975151062,,1000,5,800,normalized_16_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=10)",,,0.9933,637.3138930881888,2881.349874973297,,1000,5,10,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=100)",,,0.9933,648.3258739917459,2881.349874973297,,1000,5,100,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=1000)",,,1.0,92.84992932780285,2881.349874973297,,1000,5,1000,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=150)",,,0.99783,463.9423169529444,2881.349874973297,,1000,5,150,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=20)",,,0.9933,645.5467089381386,2881.349874973297,,1000,5,20,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=200)",,,0.99904,360.6530093333558,2881.349874973297,,1000,5,200,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=30)",,,0.9933,648.4777919532361,2881.349874973297,,1000,5,30,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=300)",,,0.99981,249.54961001540232,2881.349874973297,,1000,5,300,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=40)",,,0.9933,669.6735114668709,2881.349874973297,,1000,5,40,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=400)",,,0.99999,205.15098305834402,2881.349874973297,,1000,5,400,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=50)",,,0.9933,623.2157709556349,2881.349874973297,,1000,5,50,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=500)",,,1.0,162.17207059752107,2881.349874973297,,1000,5,500,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=60)",,,0.9933,633.5050946330743,2881.349874973297,,1000,5,60,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=600)",,,1.0,144.27594622235156,2881.349874973297,,1000,5,600,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=80)",,,0.9933,651.6440459647932,2881.349874973297,,1000,5,80,normalized_48_500.hdf5
+hnswlib,ccnews-nomic-768-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=800)",,,1.0,113.83546200444201,2881.349874973297,,1000,5,800,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=10)",,,0.98852,1690.2468627370474,2878.191512823105,,1000,5,10,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=100)",,,0.98852,1680.2030262164883,2878.191512823105,,1000,5,100,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=1000)",,,1.0,255.63308492881524,2878.191512823105,,1000,5,1000,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=150)",,,0.99673,1217.4517883209805,2878.191512823105,,1000,5,150,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=20)",,,0.98852,1691.5883532359428,2878.191512823105,,1000,5,20,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=200)",,,0.99858,953.6116009958891,2878.191512823105,,1000,5,200,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=30)",,,0.98852,1696.6507667644694,2878.191512823105,,1000,5,30,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=300)",,,0.99955,685.2274593703241,2878.191512823105,,1000,5,300,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=40)",,,0.98852,1676.676223812132,2878.191512823105,,1000,5,40,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=400)",,,0.99992,548.8018544370276,2878.191512823105,,1000,5,400,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=50)",,,0.98852,1756.5595955975907,2878.191512823105,,1000,5,50,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=500)",,,0.99997,464.19112838163596,2878.191512823105,,1000,5,500,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=60)",,,0.98852,1779.8450073141537,2878.191512823105,,1000,5,60,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=600)",,,0.99999,403.2082782157658,2878.191512823105,,1000,5,600,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=80)",,,0.98852,1733.1515703651908,2878.191512823105,,1000,5,80,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=800)",,,1.0,305.27516606610027,2878.191512823105,,1000,5,800,normalized_16_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=10)",,,0.99772,1203.2347814070229,3694.7792768478394,,1000,5,10,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=100)",,,0.99772,1229.6653406767014,3694.7792768478394,,1000,5,100,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=1000)",,,1.0,195.03308328289324,3694.7792768478394,,1000,5,1000,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=150)",,,0.99951,897.7392556186386,3694.7792768478394,,1000,5,150,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=20)",,,0.99772,1193.4715817102779,3694.7792768478394,,1000,5,20,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=200)",,,0.99986,711.2999699320696,3694.7792768478394,,1000,5,200,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=30)",,,0.99772,1226.6454232186159,3694.7792768478394,,1000,5,30,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=300)",,,0.99999,514.8155840470059,3694.7792768478394,,1000,5,300,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=40)",,,0.99772,1224.4128272601456,3694.7792768478394,,1000,5,40,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=400)",,,1.0,407.57071068038834,3694.7792768478394,,1000,5,400,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=50)",,,0.99772,1237.6660498122842,3694.7792768478394,,1000,5,50,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=500)",,,1.0,344.1810052980292,3694.7792768478394,,1000,5,500,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=60)",,,0.99772,1234.7355669484782,3694.7792768478394,,1000,5,60,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=600)",,,1.0,296.4895863258703,3694.7792768478394,,1000,5,600,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=80)",,,0.99772,1224.1136848388037,3694.7792768478394,,1000,5,80,normalized_48_500.hdf5
+hnswlib,imagenet-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=800)",,,1.0,233.43298810402976,3694.7792768478394,,1000,5,800,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=10)",,,0.83256,1596.8310089272732,2731.799037694931,,1000,5,10,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=100)",,,0.83256,1560.5540282655686,2731.799037694931,,1000,5,100,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=1000)",,,0.99242,212.3416345588163,2731.799037694931,,1000,5,1000,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=150)",,,0.88879,1150.0509807691772,2731.799037694931,,1000,5,150,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=20)",,,0.83256,1590.2539550120655,2731.799037694931,,1000,5,20,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=200)",,,0.91847,901.0193463253618,2731.799037694931,,1000,5,200,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=30)",,,0.83256,1594.5967347610967,2731.799037694931,,1000,5,30,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=300)",,,0.94946,612.5898976172977,2731.799037694931,,1000,5,300,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=40)",,,0.83256,1583.484078232823,2731.799037694931,,1000,5,40,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=400)",,,0.96369,486.98616475082514,2731.799037694931,,1000,5,400,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=50)",,,0.83256,1564.7038068260595,2731.799037694931,,1000,5,50,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=500)",,,0.97244,395.3672335618704,2731.799037694931,,1000,5,500,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=60)",,,0.83256,1586.7159082410549,2731.799037694931,,1000,5,60,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=600)",,,0.9828,333.26577222972884,2731.799037694931,,1000,5,600,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=80)",,,0.83256,1591.6012547786238,2731.799037694931,,1000,5,80,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=800)",,,0.98915,260.2280725944264,2731.799037694931,,1000,5,800,normalized_16_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=10)",,,0.89435,941.8120152059744,3919.2416803836823,,1000,5,10,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=100)",,,0.89435,898.7242786469511,3919.2416803836823,,1000,5,100,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=1000)",,,0.99684,126.10594909469833,3919.2416803836823,,1000,5,1000,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=150)",,,0.93515,644.9296117260826,3919.2416803836823,,1000,5,150,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=20)",,,0.89435,899.7581638616883,3919.2416803836823,,1000,5,20,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=200)",,,0.95513,506.46682209921215,3919.2416803836823,,1000,5,200,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=30)",,,0.89435,907.9308092450995,3919.2416803836823,,1000,5,30,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=300)",,,0.97415,373.5607993991309,3919.2416803836823,,1000,5,300,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=40)",,,0.89435,997.4616912526458,3919.2416803836823,,1000,5,40,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=400)",,,0.98365,276.83264383952644,3919.2416803836823,,1000,5,400,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=50)",,,0.89435,937.8308427650742,3919.2416803836823,,1000,5,50,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=500)",,,0.98907,227.05554112346533,3919.2416803836823,,1000,5,500,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=60)",,,0.89435,920.2912522563602,3919.2416803836823,,1000,5,60,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=600)",,,0.99272,198.38153298752712,3919.2416803836823,,1000,5,600,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=80)",,,0.89435,918.7662574306701,3919.2416803836823,,1000,5,80,normalized_48_500.hdf5
+hnswlib,laion-clip-512-normalized,"HNSWLib(M=48, efConstruction=500, efQuery=800)",,,0.99546,153.67248666724277,3919.2416803836823,,1000,5,800,normalized_48_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=10)",,,0.95434,1582.3461972247899,27030.285143613815,,1000,5,10,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=100)",,,0.95434,1574.061411880992,27030.285143613815,,1000,5,100,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=1000)",,,0.99922,213.0351877157616,27030.285143613815,,1000,5,1000,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=150)",,,0.97363,1132.9952312645796,27030.285143613815,,1000,5,150,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=20)",,,0.95434,1582.3244085912308,27030.285143613815,,1000,5,20,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=200)",,,0.98233,884.1243428242398,27030.285143613815,,1000,5,200,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=30)",,,0.95434,1581.5079680991767,27030.285143613815,,1000,5,30,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=300)",,,0.9917,620.2188869538207,27030.285143613815,,1000,5,300,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=40)",,,0.95434,1581.69167610678,27030.285143613815,,1000,5,40,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=400)",,,0.99486,479.30479858138597,27030.285143613815,,1000,5,400,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=50)",,,0.95434,1579.3895843047908,27030.285143613815,,1000,5,50,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=500)",,,0.99654,395.5089347572341,27030.285143613815,,1000,5,500,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=60)",,,0.95434,1579.2778343936136,27030.285143613815,,1000,5,60,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=600)",,,0.99734,335.9321179373712,27030.285143613815,,1000,5,600,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=80)",,,0.95434,1579.9193954374116,27030.285143613815,,1000,5,80,normalized_16_500.hdf5
+hnswlib,msmarco-qwen-1024-normalized,"HNSWLib(M=16, efConstruction=500, efQuery=800)",,,0.99871,260.03775575955444,27030.285143613815,,1000,5,800,normalized_16_500.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=1)",,,0.48987,3959.975263602578,60.69096779823303,,1000,5,1,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=128)",,,0.99614,69.46943661097015,60.69096779823303,,1000,5,128,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=16)",,,0.9184,458.2831374142602,60.69096779823303,,1000,5,16,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=2)",,,0.63523,2482.7806009652104,60.69096779823303,,1000,5,2,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=32)",,,0.96225,253.07783533439448,60.69096779823303,,1000,5,32,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=4)",,,0.76277,1403.4231229524385,60.69096779823303,,1000,5,4,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=64)",,,0.98531,134.28423957135323,60.69096779823303,,1000,5,64,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=1024, n_probe=8)",,,0.85151,798.0382411034562,60.69096779823303,,1000,5,8,normalized_1024.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=1)",,,0.42977,3607.21523524087,207.5681962966919,,1000,5,1,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=128)",,,0.98959,131.14072781064985,207.5681962966919,,1000,5,128,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=16)",,,0.88098,700.7990315881569,207.5681962966919,,1000,5,16,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=2)",,,0.57696,2596.532470672308,207.5681962966919,,1000,5,2,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=256)",,,0.99734,68.75586023385648,207.5681962966919,,1000,5,256,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=32)",,,0.93782,422.827148700548,207.5681962966919,,1000,5,32,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=4)",,,0.70359,1737.4647488978862,207.5681962966919,,1000,5,4,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=64)",,,0.97221,239.4005805454885,207.5681962966919,,1000,5,64,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=2048, n_probe=8)",,,0.80276,1093.8157928524017,207.5681962966919,,1000,5,8,normalized_2048.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=1)",,,0.37453,1224.473668059745,410.22754430770874,,1000,5,1,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=128)",,,0.98188,213.1047133350241,410.22754430770874,,1000,5,128,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=16)",,,0.83999,710.370825352244,410.22754430770874,,1000,5,16,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=2)",,,0.51002,1180.5047921344903,410.22754430770874,,1000,5,2,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=256)",,,0.99426,129.30581420409325,410.22754430770874,,1000,5,256,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=32)",,,0.90801,530.033853992683,410.22754430770874,,1000,5,32,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=4)",,,0.63796,990.9283064357458,410.22754430770874,,1000,5,4,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=512)",,,0.99866,64.38583864728517,410.22754430770874,,1000,5,512,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=64)",,,0.95376,349.7263656566804,410.22754430770874,,1000,5,64,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=4096, n_probe=8)",,,0.75202,872.7105838246947,410.22754430770874,,1000,5,8,normalized_4096.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=1)",,,0.54203,3052.408141792944,19.12980031967163,,1000,5,1,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=16)",,,0.94311,266.6224335832861,19.12980031967163,,1000,5,16,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=2)",,,0.68813,1685.8801800544732,19.12980031967163,,1000,5,2,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=32)",,,0.97614,139.44469733307136,19.12980031967163,,1000,5,32,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=4)",,,0.80463,910.0777736986299,19.12980031967163,,1000,5,4,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=64)",,,0.99259,71.81665903487821,19.12980031967163,,1000,5,64,normalized_512.hdf5
+ivf(faiss),ccnews-nomic-768-normalized,"FaissIVF(n_list=512, n_probe=8)",,,0.88988,499.82867092647945,19.12980031967163,,1000,5,8,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=1)",,,0.62326,3309.9373537759498,53.50785183906555,,1000,5,1,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=128)",,,1.0,43.63451390679274,53.50785183906555,,1000,5,128,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=16)",,,0.98568,309.1889519898921,53.50785183906555,,1000,5,16,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=2)",,,0.77391,1911.4197838582627,53.50785183906555,,1000,5,2,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=32)",,,0.99711,162.60638291455516,53.50785183906555,,1000,5,32,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=4)",,,0.88233,1017.7226515195197,53.50785183906555,,1000,5,4,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=64)",,,0.99983,84.28082222859067,53.50785183906555,,1000,5,64,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=8)",,,0.95113,567.6558116615511,53.50785183906555,,1000,5,8,normalized_1024.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=1)",,,0.54926,3835.139829209235,169.42750597000122,,1000,5,1,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=128)",,,0.99992,85.46608165636705,169.42750597000122,,1000,5,128,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=16)",,,0.97327,529.6109142298544,169.42750597000122,,1000,5,16,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=2)",,,0.71497,2589.297325260455,169.42750597000122,,1000,5,2,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=256)",,,1.0,43.47959212239131,169.42750597000122,,1000,5,256,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=32)",,,0.99327,304.5528163170355,169.42750597000122,,1000,5,32,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=4)",,,0.84365,1558.6183198815747,169.42750597000122,,1000,5,4,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=64)",,,0.99878,163.21404375871163,169.42750597000122,,1000,5,64,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=8)",,,0.92633,892.4167948772196,169.42750597000122,,1000,5,8,normalized_2048.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=1)",,,0.463,2469.8949861893234,614.6052813529968,,1000,5,1,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=128)",,,0.99945,153.62369854351775,614.6052813529968,,1000,5,128,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=16)",,,0.95367,706.8074621176046,614.6052813529968,,1000,5,16,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=2)",,,0.64352,1902.0900567377544,614.6052813529968,,1000,5,2,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=256)",,,0.99998,81.58912453427479,614.6052813529968,,1000,5,256,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=32)",,,0.98485,463.1922075730246,614.6052813529968,,1000,5,32,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=4)",,,0.78815,1418.2636856741508,614.6052813529968,,1000,5,4,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=512)",,,1.0,42.427876323021586,614.6052813529968,,1000,5,512,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=64)",,,0.99678,279.7121824936106,614.6052813529968,,1000,5,64,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=8)",,,0.88898,1028.545993867049,614.6052813529968,,1000,5,8,normalized_4096.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=1)",,,0.65351,2187.716649777807,19.715339422225952,,1000,5,1,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=16)",,,0.99103,164.35109388375056,19.715339422225952,,1000,5,16,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=2)",,,0.80713,1131.02128042934,19.715339422225952,,1000,5,2,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=32)",,,0.99854,84.57426674189217,19.715339422225952,,1000,5,32,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=4)",,,0.91414,592.1946933942498,19.715339422225952,,1000,5,4,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=64)",,,0.99995,43.278783713021575,19.715339422225952,,1000,5,64,normalized_512.hdf5
+ivf(faiss),imagenet-clip-512-normalized,"FaissIVF(n_list=512, n_probe=8)",,,0.96972,318.2359867846962,19.715339422225952,,1000,5,8,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=1)",,,0.3425,4239.564531042274,50.02563834190369,,1000,5,1,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=128)",,,0.9887,59.37524077431002,50.02563834190369,,1000,5,128,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=16)",,,0.83017,422.67184977767107,50.02563834190369,,1000,5,16,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=2)",,,0.4746,2579.747303112235,50.02563834190369,,1000,5,2,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=32)",,,0.90615,228.00007779687317,50.02563834190369,,1000,5,32,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=4)",,,0.60307,1439.6707425214406,50.02563834190369,,1000,5,4,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=64)",,,0.95937,116.71981541802732,50.02563834190369,,1000,5,64,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=1024, n_probe=8)",,,0.72771,781.6532874389134,50.02563834190369,,1000,5,8,normalized_1024.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=1)",,,0.29,4556.220950634745,162.92852568626404,,1000,5,1,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=128)",,,0.97682,114.62970352995015,162.92852568626404,,1000,5,128,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=16)",,,0.79,707.7021783591535,162.92852568626404,,1000,5,16,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=2)",,,0.42294,3294.5817024083663,162.92852568626404,,1000,5,2,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=256)",,,0.99463,58.22547407988399,162.92852568626404,,1000,5,256,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=32)",,,0.87708,398.96070359635104,162.92852568626404,,1000,5,32,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=4)",,,0.5603,2075.6283461981293,162.92852568626404,,1000,5,4,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=64)",,,0.93741,219.76059325242113,162.92852568626404,,1000,5,64,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=2048, n_probe=8)",,,0.68323,1245.5980334716241,162.92852568626404,,1000,5,8,normalized_2048.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=1)",,,0.23711,2906.364138170342,566.3745405673981,,1000,5,1,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=128)",,,0.95905,205.60701691411376,566.3745405673981,,1000,5,128,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=16)",,,0.74672,862.5984347188495,566.3745405673981,,1000,5,16,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=2)",,,0.36916,2453.1352814352695,566.3745405673981,,1000,5,2,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=256)",,,0.98671,109.77888292435406,566.3745405673981,,1000,5,256,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=32)",,,0.8398,578.502616788087,566.3745405673981,,1000,5,32,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=4)",,,0.50559,1844.6854649463971,566.3745405673981,,1000,5,4,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=512)",,,0.99737,56.83897809599852,566.3745405673981,,1000,5,512,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=64)",,,0.91027,358.3421726521813,566.3745405673981,,1000,5,64,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=4096, n_probe=8)",,,0.63343,1238.6027723921266,566.3745405673981,,1000,5,8,normalized_4096.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=1)",,,0.3645,2811.5660593780876,17.164544582366943,,1000,5,1,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=16)",,,0.85513,227.3211532106786,17.164544582366943,,1000,5,16,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=2)",,,0.51215,1524.5447330806687,17.164544582366943,,1000,5,2,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=32)",,,0.92811,116.60482310070445,17.164544582366943,,1000,5,32,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=4)",,,0.64322,812.1415903943868,17.164544582366943,,1000,5,4,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=64)",,,0.9767,59.045176491444,17.164544582366943,,1000,5,64,normalized_512.hdf5
+ivf(faiss),laion-clip-512-normalized,"FaissIVF(n_list=512, n_probe=8)",,,0.76104,425.2153256115496,17.164544582366943,,1000,5,8,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=1)",,,0.53529,334.15773290500783,319.0978798866272,,1000,5,1,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=128)",,,0.99611,3.281164917277622,319.0978798866272,,1000,5,128,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=16)",,,0.93963,25.842578449425915,319.0978798866272,,1000,5,16,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=2)",,,0.69238,181.91187257116354,319.0978798866272,,1000,5,2,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=32)",,,0.97033,13.050855020280382,319.0978798866272,,1000,5,32,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=4)",,,0.80653,96.52510128576687,319.0978798866272,,1000,5,4,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=64)",,,0.98822,6.575539957136065,319.0978798866272,,1000,5,64,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=1024, n_probe=8)",,,0.88721,50.49551627190144,319.0978798866272,,1000,5,8,normalized_1024.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=1)",,,0.52383,487.48447835899543,739.8114309310913,,1000,5,1,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=128)",,,0.99153,6.33909835482496,739.8114309310913,,1000,5,128,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=16)",,,0.91795,47.850242678840054,739.8114309310913,,1000,5,16,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=2)",,,0.67718,291.9578259498653,739.8114309310913,,1000,5,2,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=256)",,,0.99756,3.2152146203770684,739.8114309310913,,1000,5,256,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=32)",,,0.95487,24.844174511054497,739.8114309310913,,1000,5,32,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=4)",,,0.78621,168.95456856393716,739.8114309310913,,1000,5,4,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=64)",,,0.97902,12.661130182671624,739.8114309310913,,1000,5,64,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=2048, n_probe=8)",,,0.86524,90.8486370178358,739.8114309310913,,1000,5,8,normalized_2048.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=1)",,,0.51285,552.8510773669514,1892.3562519550323,,1000,5,1,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=128)",,,0.98601,13.33117473755293,1892.3562519550323,,1000,5,128,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=16)",,,0.90198,92.1214430474806,1892.3562519550323,,1000,5,16,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=2)",,,0.65576,407.5395415855196,1892.3562519550323,,1000,5,2,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=256)",,,0.99499,6.762023803476365,1892.3562519550323,,1000,5,256,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=32)",,,0.94242,49.290161808209966,1892.3562519550323,,1000,5,32,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=4)",,,0.76378,272.2694373450368,1892.3562519550323,,1000,5,4,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=512)",,,0.99844,3.407387178703227,1892.3562519550323,,1000,5,512,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=64)",,,0.96907,25.754080645631994,1892.3562519550323,,1000,5,64,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=4096, n_probe=8)",,,0.845,162.71569604041855,1892.3562519550323,,1000,5,8,normalized_4096.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=1)",,,0.56444,175.876797054165,176.38678646087646,,1000,5,1,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=16)",,,0.95311,13.269650120194555,176.38678646087646,,1000,5,16,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=2)",,,0.72148,91.1836493166211,176.38678646087646,,1000,5,2,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=32)",,,0.97918,6.706139272633714,176.38678646087646,,1000,5,32,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=4)",,,0.83436,47.624802897608376,176.38678646087646,,1000,5,4,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=64)",,,0.99258,3.360183897359099,176.38678646087646,,1000,5,64,normalized_512.hdf5
+ivf(faiss),msmarco-qwen-1024-normalized,"FaissIVF(n_list=512, n_probe=8)",,,0.90875,24.41522343272926,176.38678646087646,,1000,5,8,normalized_512.hdf5

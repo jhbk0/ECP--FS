@@ -1,0 +1,72 @@
+JobID|JobName|Partition|NodeList|Elapsed|State|ReqMem|MaxRSS
+170938|bash|scavenge|desktop15|01:00:17|TIMEOUT|16G|
+171032|ecpfs-build|scavenge|cn18|00:29:38|COMPLETED|32G|
+171033|ecpfs-build|scavenge|cn10|00:00:42|CANCELLED by 50125|32G|
+171036|ecpfs-dry|scavenge|cn8|00:05:23|FAILED|16G|
+180660|ecp_check|cores|cn8|00:00:43|COMPLETED|2G|
+180661|ecp_probe|cores|cn8|00:00:12|COMPLETED|8G|
+181938|ecp_install|cores|cn14|00:36:14|COMPLETED|16G|
+181962|ecp_download|cores|cn14|00:11:39|CANCELLED by 50125|4G|
+181963|ecp_download|cores|cn14|00:37:42|COMPLETED|4G|
+181967|ecp_pilot|cores|cn8|00:12:55|COMPLETED|48G|
+182057|ecp_full|cores|cn8|03:29:55|COMPLETED|96G|
+182348|ecp_chunk|cores|None assigned|00:00:00|CANCELLED by 50125|48G|
+182350|ecp_chunk|cores|cn18|00:06:05|COMPLETED|48G|
+182352|ecp_run2_test|cores|cn18|00:02:49|COMPLETED|48G|
+182354|vibe_dl|cores|cn14|00:02:52|COMPLETED|4G|
+182359_0|ecp_ds|cores|cn18|00:00:47|CANCELLED by 50125|48G|
+182359_1|ecp_ds|cores|cn18|00:00:46|CANCELLED by 50125|48G|
+182359_2|ecp_ds|cores|cn18|00:00:46|CANCELLED by 50125|48G|
+182362_0|ecp_ds|cores|cn18|00:15:36|COMPLETED|48G|
+182362_1|ecp_ds|cores|cn18|00:12:37|COMPLETED|48G|
+182362_2|ecp_ds|cores|cn18|00:10:45|COMPLETED|48G|
+182372|ecp_msm|cores|cn18|00:37:40|CANCELLED by 50125|120G|
+182384_0|ecp_all|cores|cn8|01:04:23|COMPLETED|100G|
+182384_1|ecp_all|cores|cn8|01:03:39|COMPLETED|100G|
+182384_2|ecp_all|cores|cn8|00:57:18|COMPLETED|100G|
+182384_3|ecp_all|cores|cn8|03:10:11|COMPLETED|100G|
+198997|vibe_install|cores|cn16|00:20:51|COMPLETED|16G|
+199005_[0-3%1]|vibe_ivf|cores|None assigned|00:00:00|CANCELLED by 50125|150G|
+199008_0|vibe_ivf|cores|cn8|00:32:04|COMPLETED|150G|
+199008_1|vibe_ivf|cores|cn8|00:38:22|COMPLETED|150G|
+199008_2|vibe_ivf|cores|cn8|00:33:59|COMPLETED|150G|
+199008_3|vibe_ivf|cores|cn8|04:46:04|COMPLETED|150G|
+199009_0|vibe_hnsw|cores|cn8|00:00:01|FAILED|48G|
+199009_1|vibe_hnsw|cores|cn8|00:00:00|FAILED|48G|
+199009_2|vibe_hnsw|cores|cn8|00:00:00|FAILED|48G|
+199010|vibe_ecp_inst|cores|cn15|00:02:26|FAILED|16G|
+199013|vibe_ecp_inst|cores|cn15|00:00:10|COMPLETED|16G|
+199026|vibe_ecp_test|cores|cn15|00:01:10|COMPLETED|16G|
+199033_0|vibe_ecp|cores|cn8|01:35:07|COMPLETED|150G|
+199033_1|vibe_ecp|cores|cn8|01:51:31|COMPLETED|150G|
+199033_2|vibe_ecp|cores|cn8|01:42:28|COMPLETED|150G|
+199033_3|vibe_ecp|cores|cn8|02:09:57|OUT_OF_MEMORY|150G|
+199488_0|vibe_hnsw|cores|cn8|01:34:48|COMPLETED|48G|
+199488_1|vibe_hnsw|cores|cn8|02:04:27|COMPLETED|48G|
+199488_2|vibe_hnsw|cores|cn8|02:10:37|COMPLETED|48G|
+200348_3|vibe_ecp|cores|cn8|02:27:51|COMPLETED|230G|
+200349|collect|cores|cn14|00:00:19|COMPLETED|8G|
+200504_0|ecp_multi|cores|cn14|00:09:33|COMPLETED|24G|
+200504_1|ecp_multi|cores|cn14|00:10:57|COMPLETED|24G|
+200529_0|ecp_rc|cores|cn14|01:48:13|CANCELLED by 50125|24G|
+200531_0|ecp_km|cores|cn17|00:26:48|COMPLETED|32G|
+200531_1|ecp_km|cores|cn15|00:17:57|COMPLETED|32G|
+200550_0|ecp_flat|cores|cn14|00:08:34|COMPLETED|24G|
+200550_1|ecp_flat|cores|cn14|00:10:54|COMPLETED|24G|
+200562|ecp_prof|cores|cn14|00:02:26|COMPLETED|16G|
+200569_0|ecp_l1|cores|cn14|00:07:51|COMPLETED|24G|
+200569_1|ecp_l1|cores|cn14|00:05:30|OUT_OF_MEMORY|24G|
+200582|ecp_prof|cores|cn14|00:01:43|COMPLETED|16G|
+200602|ecp_zarr|cores|cn8|00:00:47|COMPLETED|16G|
+200606_1|ecp_l1|cores|cn16|00:00:03|FAILED|64G|
+200665_1|ecp_rc|cores|cn14|01:38:25|COMPLETED|24G|
+200666_1|ecp_l1|cores|cn8|00:09:12|COMPLETED|64G|
+200848_[1]|ecp_l1|cores|None assigned|00:00:00|CANCELLED by 50125|64G|
+200851_1|ecp_l1|cores|cn16|02:00:29|TIMEOUT|64G|
+200857_0|vibe_ecpt|cores|cn8|01:12:15|COMPLETED|64G|
+200857_1|vibe_ecpt|cores|cn8|01:25:52|OUT_OF_MEMORY|64G|
+200857_2|vibe_ecpt|cores|cn8|01:38:17|COMPLETED|64G|
+200858|vibe_ecpt_inst|cores|cn14|00:00:12|COMPLETED|8G|
+202475|collect|cores|cn14|00:00:14|COMPLETED|8G|
+202496|vibe_hnsw_ms|cores|cn8|07:40:45|COMPLETED|150G|
+202497_1|vibe_ecpt_r|cores|cn8|00:20:42|COMPLETED|128G|
